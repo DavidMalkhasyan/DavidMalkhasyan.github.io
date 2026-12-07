@@ -580,3 +580,6 @@ a { color: inherit; }
   .name .line > span { transform: none; }
   .ticker-track { animation: none; }
 }
+
+.event-project { margin-bottom: clamp(56px, 8vw, 112px); }
+#projects .cards > :only-child { grid-column: 1 / -1; }
