@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>David Malkhasyan — Software Engineer</title>
-  <meta name="description" content="David Malkhasyan, software engineer working across the full stack, focused on JavaScript, TypeScript and backend engineering: Node.js, Express, PostgreSQL, Prisma, MongoDB, Docker.">
+  <meta name="description" content="David Malkhasyan, software engineer working across the full stack, focused on JavaScript, TypeScript and backend engineering: Node.js, NestJS, Fastify, Express, PostgreSQL, Prisma, Docker.">
   <meta name="google-site-verification" content="jIHRKXPWRMVeYrF7B-c8E6IL94d7o1Ks21qu7p0XUHw">
   <link rel="canonical" href="https://davidmalkhasyan.github.io/">
   <meta name="author" content="David Malkhasyan">
@@ -38,7 +38,7 @@
       { "@type": "CollegeOrUniversity", "name": "South Ural State University" },
       { "@type": "EducationalOrganization", "name": "Picsart Academy" }
     ],
-    "knowsAbout": ["Software Engineering", "Backend Development", "Node.js", "TypeScript", "PostgreSQL", "MongoDB", "React", "Next.js", "Docker"]
+    "knowsAbout": ["Software Engineering", "Backend Development", "Node.js", "NestJS", "Fastify", "TypeScript", "PostgreSQL", "MongoDB", "React", "Next.js", "Docker"]
   }
   </script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2316130f'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%23ff5a1f'>DM</text></svg>">
@@ -56,6 +56,7 @@
   <header class="nav">
     <a class="logo" href="#top" aria-label="David Malkhasyan, home">DM<span>.</span></a>
     <nav aria-label="Main">
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
@@ -96,7 +97,7 @@
       <div class="hero-grid">
         <div class="intro reveal">
           <p class="lede">
-            I build full-stack apps in JavaScript and TypeScript, with a growing focus on the backend:
+            I build full-stack applications in TypeScript, with a focus on backend engineering:
             <span class="rotator" aria-live="polite"><span class="rot-word">REST APIs</span></span>
           </p>
           <div class="cta">
@@ -128,18 +129,69 @@
     <!-- TICKER -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>TypeScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>React</span><span>Next.js</span><span>Docker</span><span>Linux</span><span>C</span>
-        <span>TypeScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>React</span><span>Next.js</span><span>Docker</span><span>Linux</span><span>C</span>
+        <span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>Fastify</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>React</span><span>Next.js</span><span>Docker</span><span>Linux</span><span>C</span>
+        <span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>Fastify</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>React</span><span>Next.js</span><span>Docker</span><span>Linux</span><span>C</span>
       </div>
     </div>
+
+    <section id="experience" class="section work">
+      <header class="section-head reveal">
+        <span class="index">01</span>
+        <h2>Current experience</h2>
+        <p>Collaborative engineering, from API contracts to tested implementation.</p>
+      </header>
+      <article class="project">
+        <div class="project-copy reveal">
+          <h3>RoboStock</h3>
+          <p class="project-tag">Backend developer · Team project · In development</p>
+          <p>A warehouse management platform with robot simulation. I implemented the backend of the warehouse map editor, including persistent storage, object creation, movement and deletion, placement validation, access control and atomic updates.</p>
+          <ul class="chips">
+            <li>NestJS</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Zod</li><li>Vitest &amp; Supertest</li>
+          </ul>
+          <div class="cta">
+            <a class="btn primary magnetic" href="https://github.com/shanaeva/robostock/pull/15" target="_blank" rel="noopener">My contribution <span aria-hidden="true">↗</span></a>
+            <a class="btn ghost magnetic" href="https://github.com/shanaeva/robostock" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </div>
+        <div class="stack-group reveal">
+          <header><span class="stack-path">/ROBO-18</span><h3>Warehouse map editor</h3></header>
+          <ul class="chips">
+            <li>API contract</li><li>Spatial validation</li><li>Atomic persistence</li><li>Unit &amp; E2E tests</li>
+          </ul>
+          <p class="proof">Merged on November 26, 2026. The PR reported 356 passing unit tests and 96 passing E2E tests across the backend.</p>
+        </div>
+      </article>
+    </section>
 
     <!-- FEATURED WORK -->
     <section id="work" class="section work">
       <header class="section-head reveal">
-        <span class="index">01</span>
-        <h2>Featured project</h2>
-        <p>A complete product, from data model to deployment.</p>
+        <span class="index">02</span>
+        <h2>Featured projects</h2>
+        <p>Full-stack products, from data models to reproducible deployments.</p>
       </header>
+
+      <article class="project event-project">
+        <div class="project-copy reveal">
+          <h3>EventFlow</h3>
+          <p class="project-tag">Event registration &amp; attendance management</p>
+          <p>An AI-assisted engineering case study built for the MadDevs junior developer assignment. Organizers publish events, manage capacity and issue QR tickets; participants register by email, join waiting lists and receive automatic seat promotions.</p>
+          <ul class="chips">
+            <li>Fastify · React 19 · TypeScript</li><li>PostgreSQL · Kysely</li><li>FIFO waiting list</li><li>QR check-in · SSE</li><li>Docker demo · CI</li>
+          </ul>
+          <div class="cta">
+            <a class="btn primary magnetic" href="https://github.com/DavidMalkhasyan/event-registration-system" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+            <a class="btn ghost magnetic" href="https://github.com/DavidMalkhasyan/event-registration-system/blob/main/QUICKSTART_RU.md" target="_blank" rel="noopener">Run locally</a>
+          </div>
+        </div>
+        <div class="stack-group reveal">
+          <header><span class="stack-path">/architecture</span><h3>Reliable by design</h3></header>
+          <ul class="chips">
+            <li>Modular monolith</li><li>Row-level locking</li><li>Transactional outbox</li><li>Background worker</li><li>Integration &amp; browser tests</li>
+          </ul>
+          <p class="proof">Database transactions protect capacity and attendance consistency. Email retries run in a separate worker, and SSE keeps check-in counts synchronized. A seeded Docker demo is available; no public production deployment.</p>
+        </div>
+      </article>
 
       <article class="project">
         <div class="project-copy reveal">
@@ -193,7 +245,7 @@
       <dl class="stats">
         <div class="reveal"><dt>Releases</dt><dd data-count="6">6</dd></div>
         <div class="reveal"><dt>Database models</dt><dd data-count="35">35</dd></div>
-        <div class="reveal"><dt>Lines of TypeScript</dt><dd data-count="14.7" data-suffix="k">14.7k</dd></div>
+        <div class="reveal"><dt>Supported languages</dt><dd data-count="3">3</dd></div>
         <div class="reveal"><dt>Automated tests</dt><dd data-count="24">24</dd></div>
       </dl>
 
@@ -225,38 +277,14 @@
     <!-- MORE PROJECTS -->
     <section id="projects" class="section more">
       <header class="section-head reveal">
-        <span class="index">02</span>
+        <span class="index">03</span>
         <h2>More projects</h2>
-        <p>Each one built to learn a different backend problem.</p>
+        <p>Additional collaborative work.</p>
       </header>
 
       <ul class="cards">
-        <li class="card reveal" style="--c: var(--gold)">
-          <span class="card-no">02.1</span>
-          <h3>Banking System</h3>
-          <p>Multiple accounts per user with currencies, deposits, withdrawals and account-to-account transfers
-            inside PostgreSQL transactions. JWT auth, Redis caching, audit logs and admin dashboards.</p>
-          <span class="card-tags">TypeScript · Express · PostgreSQL · Redis · Docker</span>
-          <a class="card-link" href="https://github.com/DavidMalkhasyan/Bank-System" target="_blank" rel="noopener" aria-label="Banking System on GitHub">↗</a>
-        </li>
-        <li class="card reveal" style="--c: var(--moss)">
-          <span class="card-no">02.2</span>
-          <h3>Live Chat</h3>
-          <p>Real-time chat platform with private messages, chat rooms, authentication, online presence
-            and typing indicators.</p>
-          <span class="card-tags">Socket.IO · Node.js · MongoDB · React · Redux</span>
-          <a class="card-link" href="https://github.com/DavidMalkhasyan/LIVECHAT" target="_blank" rel="noopener" aria-label="Live Chat on GitHub">↗</a>
-        </li>
-        <li class="card reveal" style="--c: var(--cobalt)">
-          <span class="card-no">02.3</span>
-          <h3>RBAC User Management</h3>
-          <p>Full-stack application with role-based access control: users can view, edit or delete data
-            depending on their role.</p>
-          <span class="card-tags">Node.js · Express · MongoDB · React</span>
-          <a class="card-link" href="https://github.com/DavidMalkhasyan/rbac-user-management" target="_blank" rel="noopener" aria-label="RBAC User Management on GitHub">↗</a>
-        </li>
         <li class="card reveal" style="--c: var(--accent)">
-          <span class="card-no">02.4</span>
+          <span class="card-no">03.1</span>
           <h3>Job Board</h3>
           <p>A job platform dedicated to interns and entry-level developers, where companies find motivated beginners.
             Built as a team project.</p>
@@ -269,7 +297,7 @@
     <!-- SKILLS -->
     <section id="skills" class="section skills">
       <header class="section-head reveal">
-        <span class="index">03</span>
+        <span class="index">04</span>
         <h2>Skills</h2>
         <p>What I work with, and where I've used it.</p>
       </header>
@@ -280,6 +308,9 @@
           <ul class="tools">
             <li><img src="assets/icons/nodejs.svg" alt="" width="28" height="28">Node.js</li>
             <li><img class="mono" src="assets/icons/express.svg" alt="" width="28" height="28">Express</li>
+            <li><span class="glyph">N</span>NestJS</li>
+            <li><span class="glyph">F</span>Fastify</li>
+            <li><span class="glyph">SSE</span>Server-Sent Events</li>
             <li><img class="mono" src="assets/icons/socketio.svg" alt="" width="28" height="28">Socket.IO</li>
             <li><span class="glyph">{ }</span>REST APIs</li>
             <li><span class="glyph">JWT</span>Auth &amp; RBAC</li>
@@ -293,8 +324,9 @@
             <li><img class="mono" src="assets/icons/prisma.svg" alt="" width="28" height="28">Prisma</li>
             <li><img src="assets/icons/mongodb.svg" alt="" width="28" height="28">MongoDB</li>
             <li><img src="assets/icons/redis.svg" alt="" width="28" height="28">Redis</li>
+            <li><span class="glyph">K</span>Kysely</li>
           </ul>
-          <p class="proof">A 35-model normalized schema, money transfers inside transactions, Redis cache-aside.</p>
+          <p class="proof">SQL migrations, transactional consistency, row-level locking and typed database queries.</p>
         </article>
         <article class="stack-group reveal">
           <header><span class="stack-path">/web</span><h3>Frontend</h3></header>
@@ -314,6 +346,7 @@
             <li><img class="mono" src="assets/icons/linux.svg" alt="" width="28" height="28">Linux</li>
             <li><img src="assets/icons/git.svg" alt="" width="28" height="28">Git</li>
             <li><img class="mono" src="assets/icons/bash.svg" alt="" width="28" height="28">Bash</li>
+            <li><span class="glyph">CI</span>GitHub Actions</li>
           </ul>
           <p class="proof">Docker Compose stacks, automatic HTTPS with Caddy, server setup scripts.</p>
         </article>
@@ -322,8 +355,10 @@
           <ul class="tools">
             <li><img src="assets/icons/playwright.svg" alt="" width="28" height="28">Playwright</li>
             <li><span class="glyph">Z</span>Zod</li>
+            <li><span class="glyph">V</span>Vitest</li>
+            <li><span class="glyph">HTTP</span>Supertest</li>
           </ul>
-          <p class="proof">Input validation, live-database integration tests and browser tests.</p>
+          <p class="proof">Input validation, unit tests, live-database integration tests, HTTP end-to-end tests and browser tests.</p>
         </article>
       </div>
 
@@ -332,7 +367,7 @@
     <!-- EDUCATION -->
     <section id="education" class="section education">
       <header class="section-head reveal">
-        <span class="index">04</span>
+        <span class="index">05</span>
         <h2>Education</h2>
         <p>A degree in software engineering, then an intensive academy for low-level CS and the modern web stack.</p>
       </header>
@@ -377,7 +412,7 @@
     <!-- ABOUT -->
     <section id="about" class="section about">
       <header class="section-head reveal">
-        <span class="index">05</span>
+        <span class="index">06</span>
         <h2>About</h2>
       </header>
       <div class="about-body reveal">
@@ -387,13 +422,11 @@
         </p>
         <p>
           I hold a bachelor's degree in Software Engineering and completed Picsart Academy's full-stack program.
-          My main stack is React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Docker and Linux.
-          I build applications with authentication, role-based access control, databases, real-time communication
-          and REST APIs, and I learn by building complete things that someone could actually use.
+          My main stack is TypeScript, Node.js, NestJS, Fastify, Express, React, Next.js, PostgreSQL and Docker.
+          I build applications with authentication, role-based access control, databases, real-time communication and REST APIs. I currently contribute to RoboStock, working on backend features, API contracts and automated tests. My personal projects explore database consistency, concurrent operations and reliable background processing.
         </p>
         <p>
-          I'm looking for a <strong>software engineering role</strong>, ideally on a team that takes
-          backend engineering and code review seriously.
+          I'm looking for a <strong>software engineering role</strong>, in backend or full-stack development, ideally on a team that takes engineering and code review seriously.
         </p>
 
         <div class="now">
@@ -404,6 +437,7 @@
             <li>System design</li>
             <li>Design patterns</li>
             <li>Distributed systems</li>
+            <li>C++ (learning)</li>
             <li>Scalable applications</li>
           </ul>
         </div>
@@ -412,7 +446,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
-      <p class="eyebrow reveal">06 · Contact</p>
+      <p class="eyebrow reveal">07 · Contact</p>
       <h2 class="reveal">Let's build<br>something<em>.</em></h2>
       <div class="contact-grid">
         <div class="contact-main reveal">
