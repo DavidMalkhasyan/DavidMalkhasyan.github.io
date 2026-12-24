@@ -587,3 +587,8 @@ a { color: inherit; }
 
 .event-project { margin-bottom: clamp(56px, 8vw, 112px); }
 #projects .cards > :only-child { grid-column: 1 / -1; }
+
+.contribution-stack { display: grid; gap: 18px; min-width: 0; }
+.contribution-stack .stack-group header { flex-wrap: wrap; }
+.contribution-stack h4 { margin: 0; font: 700 clamp(24px, 2.4vw, 32px)/1.05 var(--display); letter-spacing: -.03em; order: -1; }
+.contribution-stack .cta { margin-top: 20px; }
