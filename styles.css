@@ -440,6 +440,10 @@ a { color: inherit; }
   border: 1px solid var(--line); border-radius: 22px; background: var(--card);
 }
 .edu-item:not(.edu-feature) h3 { margin-top: 0; }
+.edu-summary { max-width: 70ch; margin: 18px 0; color: var(--ink-2); }
+.edu-disciplines { padding-top: 18px; border-top: 1px solid var(--line); }
+.edu-disciplines h4 { color: var(--accent); }
+.edu-disciplines li { border-color: var(--line); color: var(--ink-2); }
 .edu-badge {
   width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%;
   border: 1.5px dashed var(--ink-2); font: 700 18px/1 var(--display); color: var(--ink-2);
