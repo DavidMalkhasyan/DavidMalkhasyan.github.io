@@ -144,21 +144,35 @@
         <div class="project-copy reveal">
           <h3>RoboStock</h3>
           <p class="project-tag">Backend developer · Team project · In development</p>
-          <p>A warehouse management platform with robot simulation. I implemented the backend of the warehouse map editor, including persistent storage, object creation, movement and deletion, placement validation, access control and atomic updates.</p>
+          <p>A warehouse management platform with robot simulation. My contributions cover two connected backend modules: the warehouse map editor and the dispatcher responsible for coordinating robot movement and transport tasks.</p>
           <ul class="chips">
-            <li>NestJS</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Zod</li><li>Vitest &amp; Supertest</li>
+            <li>NestJS</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Zod</li><li>WebSocket</li><li>Vitest &amp; Supertest</li>
           </ul>
           <div class="cta">
-            <a class="btn primary magnetic" href="https://github.com/shanaeva/robostock/pull/15" target="_blank" rel="noopener">My contribution <span aria-hidden="true">↗</span></a>
-            <a class="btn ghost magnetic" href="https://github.com/shanaeva/robostock" target="_blank" rel="noopener">Repository</a>
+            <a class="btn primary magnetic" href="https://github.com/shanaeva/robostock" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="stack-group reveal">
-          <header><span class="stack-path">/ROBO-18</span><h3>Warehouse map editor</h3></header>
-          <ul class="chips">
-            <li>API contract</li><li>Spatial validation</li><li>Atomic persistence</li><li>Unit &amp; E2E tests</li>
-          </ul>
-          <p class="proof">Merged on November 26, 2026. The PR reported 356 passing unit tests and 96 passing E2E tests across the backend.</p>
+        <div class="contribution-stack">
+          <section class="stack-group reveal">
+            <header><span class="stack-path">ROBO-18 · Merged</span><h4>Warehouse Map Editor</h4></header>
+            <ul class="chips">
+              <li>Object lifecycle API</li><li>Spatial validation</li><li>Access control</li><li>Atomic persistence</li>
+            </ul>
+            <p class="proof">Implemented the map editor backend for robots, charging stations and obstacles. The merged PR reported 356 passing unit tests and 96 passing E2E tests across the backend.</p>
+            <div class="cta">
+              <a class="btn ghost magnetic" href="https://github.com/shanaeva/robostock/pull/15" target="_blank" rel="noopener">View Map Editor PR <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+          <section class="stack-group reveal">
+            <header><span class="stack-path">ROBO-38 · Open PR</span><h4>Dispatcher MVP</h4></header>
+            <ul class="chips">
+              <li>Simulation lifecycle</li><li>Pathfinding &amp; collision avoidance</li><li>Task dispatch</li><li>WebSocket updates</li><li>Robot parking &amp; recovery</li>
+            </ul>
+            <p class="proof">Implemented simulation start, pause, resume and stop; coordinated robot routes and movements; handled pickup and drop-off tasks, breakdowns, and automatic return to charging stations. Added database models, migrations and automated tests. The implementation is submitted for review and is not yet merged.</p>
+            <div class="cta">
+              <a class="btn ghost magnetic" href="https://github.com/shanaeva/robostock/pull/24" target="_blank" rel="noopener">View Dispatcher PR <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
         </div>
       </article>
     </section>
@@ -212,7 +226,7 @@
             <li>Automatic HTTPS</li>
           </ul>
           <div class="cta">
-            <a class="btn primary magnetic" href="https://fourchettebuffet.duckdns.org/en" target="_blank" rel="noopener">Visit live website <span aria-hidden="true">↗</span></a>
+            <a class="btn primary magnetic" href="https://fourchettebuffet.duckdns.org/en">Visit Fourchette website <span aria-hidden="true">↗</span></a>
             <a class="btn ghost magnetic" href="https://github.com/DavidMalkhasyan" target="_blank" rel="noopener">GitHub profile</a>
           </div>
         </div>
@@ -422,7 +436,7 @@
         <p>
           I hold a bachelor's degree in Software Engineering and completed Picsart Academy's full-stack program.
           My main stack is TypeScript, Node.js, NestJS, Fastify, Express, React, Next.js, PostgreSQL and Docker.
-          I build applications with authentication, role-based access control, databases, real-time communication and REST APIs. I currently contribute to RoboStock, working on backend features, API contracts and automated tests. My personal projects explore database consistency, concurrent operations and reliable background processing.
+          I build applications with authentication, role-based access control, databases, real-time communication and REST APIs. I currently contribute to RoboStock, developing the warehouse map editor and robot dispatcher, including API contracts, simulation logic and automated tests. My personal projects explore database consistency, concurrent operations and reliable background processing.
         </p>
         <p>
           I'm looking for a <strong>software engineering role</strong>, in backend or full-stack development, ideally on a team that takes engineering and code review seriously.
